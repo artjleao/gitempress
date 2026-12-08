@@ -994,6 +994,13 @@
         atualizarCofre();
         carregarPergunta();
         atualizarRanking();
+        document.querySelectorAll("button").forEach(botao => {
+    botao.addEventListener("click", () => {
+        setTimeout(() => {
+            window.location.href = "p.html";
+        }, 500);
+    });
+});
     </script>
 </body>
 </html>
