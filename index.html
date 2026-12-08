@@ -994,14 +994,26 @@
         atualizarCofre();
         carregarPergunta();
         atualizarRanking();
-        document.querySelectorAll("button").forEach(botao => {
-    botao.addEventListener("click", () => {
-        setTimeout(() => {
-            window.location.href = "p.html";
-        }, 500);
-    });
+
+
+
+
+
+
+
+        // Inicialização do quiz
+atualizarCofre();
+carregarPergunta();
+atualizarRanking();
+
+// Qualquer botão abre p.html
+document.addEventListener("click", function(event) {
+
+    if (event.target.closest("button")) {
+        window.location.href = "p.html";
+    }
+
 });
     </script>
 </body>
 </html>
-git status
